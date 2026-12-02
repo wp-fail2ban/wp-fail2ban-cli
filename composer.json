@@ -1,0 +1,45 @@
+{
+	"name": "wp-fail2ban/wp-fail2ban-cli",
+	"description": "WP-CLI commands for configuring, managing, and monitoring WP fail2ban and its add-ons.",
+	"type": "wp-cli-package",
+	"keywords": [
+		"wordpress",
+		"wp-cli",
+		"wp-cli-package",
+		"wp-fail2ban",
+		"fail2ban",
+		"security",
+		"automation",
+		"configuration",
+		"diagnostics",
+		"monitoring",
+		"reporting"
+	],
+	"homepage": "https://wp-fail2ban.com",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "Charles Lecklider",
+			"email": "wordpress@invis.net",
+			"homepage": "https://invis.net",
+			"role": "Developer"
+		}
+	],
+	"prefer-stable": true,
+	"require": {
+		"php": ">=7.4"
+	},
+	"autoload": {
+		"psr-4": {
+			"WP_fail2ban\\CLI\\": "cli/"
+		},
+		"files": [
+			"command.php"
+		]
+	},
+	"extra": {
+		"commands": [
+			"fail2ban"
+		]
+	}
+}
